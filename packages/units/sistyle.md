@@ -21,7 +21,7 @@ $$
 $$
 ```
 <p align="center">
-    <img src="resources/jpg/units/sistyle/example_num.jpg" width="50%">
+    <img src="resources/units/sistyle/jpg/example_num.jpg" width="50%">
 </p>
 
 2. `\SI`
@@ -31,5 +31,5 @@ $$
 $$
 ```
 <p align="center">
-    <img src="resources/jpg/units/sistyle/example_SI.jpg" width="50%">
+    <img src="resources/units/sistyle/jpg/example_SI.jpg" width="50%">
 </p>

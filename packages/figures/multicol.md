@@ -23,5 +23,5 @@ Where
 \end{tabular}
 ```
 <p align="center">
-    <img src="resources/jpg/figures/multicol/example.jpg" width="40%">
+    <img src="resources/figures/multicol/jpg/example.jpg" width="40%">
 </p>

@@ -15,5 +15,5 @@ $$
 $$
 ```
 <p align="center">
-    <img src="resources/jpg/mathematics/cancel/example.jpg" width="40%">
+    <img src="resources/mathematics/cancel/jpg/example.jpg" width="40%">
 </p>

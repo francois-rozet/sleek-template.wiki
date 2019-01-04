@@ -5,7 +5,7 @@
 #### Units
 
 <p align="center">
-    <img src="resources/jpg/units/siunits/commands.jpg" width="60%">
+    <img src="resources/units/siunits/jpg/commands.jpg" width="60%">
 </p>
 
 #### Combining
@@ -29,5 +29,5 @@ $$
 ```
 
 <p align="center">
-    <img src="resources/jpg/units/siunits/example.jpg" width="50%">
+    <img src="resources/units/siunits/jpg/example.jpg" width="50%">
 </p>

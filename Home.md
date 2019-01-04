@@ -15,7 +15,7 @@ $$
 $$
 ```
 <p align="center">
-    <img src="resources/jpg/mathematics/features/bk.jpg" width="40%">
+    <img src="resources/mathematics/features/jpg/bk.jpg" width="40%">
 </p>
 
 * `\fact` is meant to display the factorial of its argument which means adding `!` after it.
@@ -25,7 +25,7 @@ $$
 $$
 ```
 <p align="center">
-    <img src="resources/jpg/mathematics/features/fact.jpg" width="40%">
+    <img src="resources/mathematics/features/jpg/fact.jpg" width="40%">
 </p>
 
 * `\deriv` draws a roman `d`, typical to derivatives and integrals.
@@ -35,7 +35,7 @@ $$
 $$
 ```
 <p align="center">
-    <img src="resources/jpg/mathematics/features/deriv.jpg" width="40%">
+    <img src="resources/mathematics/features/jpg/deriv.jpg" width="40%">
 </p>
 
 #### Theorems
@@ -70,7 +70,7 @@ They all have an unnumbered version `framedenv*`.
 \end{thm}
 ```
 <p align="center">
-    <img src="resources/jpg/theorems/features/thm.jpg" width="75%">
+    <img src="resources/theorems/features/jpg/thm.jpg" width="75%">
 </p>
 
 ```latex
@@ -86,7 +86,7 @@ They all have an unnumbered version `framedenv*`.
 \end{proof}
 ```
 <p align="center">
-    <img src="resources/jpg/theorems/features/proof.jpg" width="75%">
+    <img src="resources/theorems/features/jpg/proof.jpg" width="75%">
 </p>
 
 ###### Examples
@@ -97,7 +97,7 @@ They all have an unnumbered version `framedenv*`.
 \end{framedthm}
 ```
 <p align="center">
-    <img src="resources/jpg/theorems/features/framedthm.jpg" width="75%">
+    <img src="resources/theorems/features/jpg/framedthm.jpg" width="75%">
 </p>
 
 ```latex
@@ -113,7 +113,7 @@ They all have an unnumbered version `framedenv*`.
 \end{framedprf}
 ```
 <p align="center">
-    <img src="resources/jpg/theorems/features/framedprf.jpg" width="75%">
+    <img src="resources/theorems/features/jpg/framedprf.jpg" width="75%">
 </p>
 
 ```latex
@@ -122,7 +122,7 @@ They all have an unnumbered version `framedenv*`.
 \end{framedquest*}
 ```
 <p align="center">
-    <img src="resources/jpg/theorems/features/framedquest_unnumbered.jpg" width="75%">
+    <img src="resources/theorems/features/jpg/framedquest_unnumbered.jpg" width="75%">
 </p>
 
 ## Packages

@@ -24,7 +24,7 @@ Where
 \end{tabular}
 ```
 <p align="center">
-    <img src="resources/jpg/figures/multirow/example.jpg" width="40%">
+    <img src="resources/figures/multirow/jpg/example.jpg" width="40%">
 </p>
 
 > `\cline{a-b}` draws an horizontal line from the box number `a` to the box number `b`.

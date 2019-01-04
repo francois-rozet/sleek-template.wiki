@@ -22,5 +22,5 @@ $$
 $$
 ```
 <p align="center">
-    <img src="resources/jpg/mathematics/esint/example.jpg" width="25%">
+    <img src="resources/mathematics/esint/jpg/example.jpg" width="25%">
 </p>

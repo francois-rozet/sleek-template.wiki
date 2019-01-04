@@ -14,5 +14,5 @@ Where `a` and `b` are the respective numbers of the first and last paragraphs.
 \lipsum[1-2]
 ```
 <p align="center">
-    <img src="resources/jpg/others/lipsum/example.jpg" width="75%">
+    <img src="resources/others/lipsum/jpg/example.jpg" width="75%">
 </p>
