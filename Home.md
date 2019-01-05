@@ -18,6 +18,16 @@ $$
     <img src="resources/mathematics/features/jpg/bk.jpg" width="40%">
 </p>
 
+* `\abs` and `\norm` are respectively the absolute value and the norm of their argument.
+```latex
+$$
+    \abs{\frac{\pi}{2}} \quad \norm{\frac{\pi}{2}}
+$$
+```
+<p align="center">
+    <img src="resources/mathematics/features/jpg/norm.jpg" width="40%">
+</p>
+
 * `\fact` is meant to display the factorial of its argument which means adding `!` after it.
 ```latex
 $$
