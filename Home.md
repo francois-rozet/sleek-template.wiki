@@ -142,7 +142,7 @@ They all have an unnumbered version `framedenv*`.
 |      Package       | Description                                                                   |
 |:------------------:|:----------------------------------------------------------------------------- |
 |     `amsmath`      | Provides environments (`align`, `alignat`, ...) to display aligned equations. |
-|     `amssymb`      | Provides additional math symbols.                                             |
+|     `amssymb`      | Provides additional [symbols](symbols).                                       |
 |        `bm`        | Defines the com­mand `\bm` which makes its ar­gu­ment bold.                   |
 | [`cancel`](cancel) | Defines commands to cross out math formulas.                                  |
 |  [`esint`](esint)  | Provides al­ter­nate in­te­gral sym­bols.                                     |
