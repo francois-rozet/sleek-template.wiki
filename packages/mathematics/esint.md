@@ -2,17 +2,9 @@
 
 ### Commands
 
-|       Command       | Integral                        |
-|:-------------------:|:------------------------------- |
-|       `\int`        | Simple                          |
-|       `\iint`       | Double                          |
-|      `\iiint`       | Triple                          |
-|      `\dotint`      | Doted                           |
-|       `\oint`       | Closed simple                   |
-|      `\oiint`       | Closed double                   |
-|      `\sqint`       | Square closed simple            |
-|  `\ointclockwise`   | Clockwise closed simple         |
-| `\ointctrclockwise` | Counter-clockwise closed simple |
+<p align="center">
+    <img src="resources/mathematics/esint/jpg/commands.jpg" width="75%">
+</p>
 
 #### Examples
 
