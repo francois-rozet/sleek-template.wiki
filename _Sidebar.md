@@ -11,6 +11,7 @@
 #### Basics reminder
 
 * [Symbols](symbols)
+* [Typographies](typographies)
 
 #### Essential packages
 
