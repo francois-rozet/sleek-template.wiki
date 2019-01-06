@@ -1,4 +1,6 @@
-# [Cancel](https://ctan.org/pkg/cancel)
+## Cancel
+
+Features of the [`cancel`](https://ctan.org/pkg/cancel) package.
 
 ### Commands
 
@@ -15,5 +17,5 @@ $$
 $$
 ```
 <p align="center">
-    <img src="resources/mathematics/cancel/jpg/example.jpg" width="40%">
+    <img src="resources/packages/mathematics/cancel/jpg/example.jpg" width="40%">
 </p>

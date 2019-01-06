@@ -1,4 +1,6 @@
-## [Multirow](https://ctan.org/pkg/multirow)
+## Multirow
+
+Features of the [`multirow`](https://ctan.org/pkg/multirow) package.
 
 ### Commands
 
@@ -24,7 +26,7 @@ Where
 \end{tabular}
 ```
 <p align="center">
-    <img src="resources/figures/multirow/jpg/example.jpg" width="40%">
+    <img src="resources/packages/figures/multirow/jpg/example.jpg" width="40%">
 </p>
 
 > `\cline{a-b}` draws an horizontal line from the box number `a` to the box number `b`.

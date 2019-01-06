@@ -1,4 +1,6 @@
-## [Multicol](https://ctan.org/pkg/multicol)
+## Multicol
+
+Features of the [`multicol`](https://ctan.org/pkg/multicol) package.
 
 ### Commands
 
@@ -10,7 +12,9 @@ Where
 
 * `n` is the number of boxes to concatenate.
 * `content` is the content of the created box.
-* `pos` is the positioning (`r`, `c` or `l`) of the content inside the created box. It should be noted that the created box has no vertical borders unless it is specified in `pos` (`|·|`).
+* `pos` is the positioning (`r`, `c` or `l`) of the content inside the created box.
+
+> The created box has no vertical borders unless it is specified in `pos` with `|`.
 
 #### Examples
 
@@ -23,5 +27,5 @@ Where
 \end{tabular}
 ```
 <p align="center">
-    <img src="resources/figures/multicol/jpg/example.jpg" width="40%">
+    <img src="resources/packages/figures/multicol/jpg/example.jpg" width="40%">
 </p>

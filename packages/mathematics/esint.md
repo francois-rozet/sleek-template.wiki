@@ -1,9 +1,11 @@
-# [Esint](https://ctan.org/pkg/esint)
+## Esint
+
+Features of the [`esint`](https://ctan.org/pkg/esint) package.
 
 ### Commands
 
 <p align="center">
-    <img src="resources/mathematics/esint/jpg/commands.jpg" width="75%">
+    <img src="resources/packages/mathematics/esint/jpg/commands.jpg" width="75%">
 </p>
 
 #### Examples
@@ -14,5 +16,5 @@ $$
 $$
 ```
 <p align="center">
-    <img src="resources/mathematics/esint/jpg/example.jpg" width="25%">
+    <img src="resources/packages/mathematics/esint/jpg/example.jpg" width="25%">
 </p>

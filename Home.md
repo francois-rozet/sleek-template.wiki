@@ -1,179 +1,106 @@
 # Welcome
 
-This wiki acts both as a sleek-template [features' wiki](#features) and a latex essential [packages inventory](#packages).
+Welcome, visitor. You find yourself on the Sleek Template's wiki. This wiki is meant to help you in your futures LaTeX adventures.
 
-## Features
+If you think something is missing or if you spot a mistake, let me know by submitting a new issue.
 
-In addition to being highly modular, Sleek Template has some built-in latex features such as additional macros, commands and environments.
+Have a great visit :v:
 
-#### Mathematics
+## Libraries features
 
-* `\rbk`, `\sbk` and `\cbk` are macros that draw respectively round, square and curly brackets around their argument.
-```latex
-$$
-    \rbk{\frac{\pi}{2}} \quad \sbk{\frac{\pi}{2}} \quad \cbk{\frac{\pi}{2}}
-$$
-```
-<p align="center">
-    <img src="resources/mathematics/features/jpg/bk.jpg" width="40%">
-</p>
+Sleek Template's libraries have some built-in features such as additional macros, commands and environments. Have a look :grin:
 
-* `\abs` and `\norm` are respectively the absolute value and the norm of their argument.
-```latex
-$$
-    \abs{\frac{\pi}{2}} \quad \norm{\frac{\pi}{2}}
-$$
-```
-<p align="center">
-    <img src="resources/mathematics/features/jpg/norm.jpg" width="40%">
-</p>
+* [Default](default)
+* [Figures](figures)
+* [Mathematics](mathematics)
+* [Theorems](theorems)
+* [Units](units)
 
-* `\fact` is meant to display the factorial of its argument which means adding `!` after it.
-```latex
-$$
-    \fact{n} = \prod_{i = 1}^{n} i
-$$
-```
-<p align="center">
-    <img src="resources/mathematics/features/jpg/fact.jpg" width="40%">
-</p>
+## Basics reminder
 
-* `\deriv` draws a roman `d`, typical to derivatives and integrals.
-```latex
-$$
-    \frac{\deriv \bm{x}}{\deriv t} = \bm{v}
-$$
-```
-<p align="center">
-    <img src="resources/mathematics/features/jpg/deriv.jpg" width="40%">
-</p>
+Everyone forgets, that's why we need reminders :wink:
 
-#### Theorems
+* [Symbols](symbols)
 
-* `thm`, `lem`, `prop`, `proof`, `defn`, `hyp`, `meth`, `quest`, `answ`, `expl`, `rmk`, `note` and `tip` are theorem-like environments with slightly different display styles.
-```latex
-\begin{env}[arg*]
-    ...
-\end{env}
-```
+## Essential packages
 
-* `framedthm`, `framedlem`, `framedprop`, `framedprf`, `frameddefn`, `framedhyp`, `framedmeth`, `framedquest`, `framedansw` and `framedexpl` are framed environments with theorem's titles.
-```latex
-\begin{framedenv}[arg*]
-    ...
-\end{framedenv}
-```
-They all have an unnumbered version `framedenv*`.
-```latex
-\begin{framedenv*}
-    ...
-\end{framedenv*}
-```
+It's sometimes hard to find the package you need. So here are the ones I find essential, sorted by utility.
 
-> `arg1*` is the optional given name.
+> Most of these packages are included in Sleek Template's libraries.
 
-##### Examples
+> Some packages have a dedicated page (`../wiki/packagename`) with further explanations and examples.
 
-```latex
-\begin{thm}[Triangle inequality]
-    Let be a triangle in Euclidean space. Then the sum of the lengths of two of its sides always surpass or equals the length of the third.
-\end{thm}
-```
-<p align="center">
-    <img src="resources/theorems/features/jpg/thm.jpg" width="75%">
-</p>
+#### Coding tools
 
-```latex
-\begin{proof}
-    Let $a$, $b$ and $c$ be the lengths of the sides of a triangle in Euclidean space and $\alpha$, $\beta$, $\gamma$ their respective opposite angle. By the generalized Pythagoras' theorem, we have
-    \begin{alignat*}{2}
-                              &  & c^2 & = a^2 + b^2 - 2ab \cos\gamma \\
-                              &  &     & \leq a^2 + b^2 + 2ab         \\
-                              &  &     & \leq (a + b)^2               \\
-        \Leftrightarrow \quad &  & c   & \leq a + b
-    \end{alignat*}
-    Therefore in any triangle, the sum of the lengths of two sides always surpass or equals the length of the third.
-\end{proof}
-```
-<p align="center">
-    <img src="resources/theorems/features/jpg/proof.jpg" width="75%">
-</p>
+|  Package  | Purpose                         |
+|:---------:|:------------------------------- |
+| `comment` | Commenting a part of your code  |
+| `xstring` | Writing conditional expressions |
 
-###### Examples
+#### Encoding
 
-```latex
-\begin{framedthm}[Triangle inequality]{\label{thm:Triangle inequality}}
-    Let be a triangle in Euclidean space. Then the sum of the lengths of two of its sides always surpass or equals the length of the third.
-\end{framedthm}
-```
-<p align="center">
-    <img src="resources/theorems/features/jpg/framedthm.jpg" width="75%">
-</p>
+|  Package   | Purpose                                        |
+|:----------:|:---------------------------------------------- |
+| `inputenc` | Input encodings support (`ASCII`, `utf8`, ...) |
+| `fontenc`  | Font encodings support (`T1`, `T2`, ...)       |
+| `eurosym`  | Definition of the `\euro` symbol               |
 
-```latex
-\begin{framedprf}
-    Let $a$, $b$ and $c$ be the lengths of the sides of a triangle in Euclidean space and $\alpha$, $\beta$, $\gamma$ their respective opposite angle. By the generalized Pythagoras' theorem, we have
-    \begin{alignat*}{2}
-                              &  & c^2 & = a^2 + b^2 - 2ab \cos\gamma \\
-                              &  &     & \leq a^2 + b^2 + 2ab         \\
-                              &  &     & \leq (a + b)^2               \\
-        \Leftrightarrow \quad &  & c   & \leq a + b
-    \end{alignat*}
-    Therefore in any triangle, the sum of the lengths of two sides always surpass or equals the length of the third. \qedadd
-\end{framedprf}
-```
-<p align="center">
-    <img src="resources/theorems/features/jpg/framedprf.jpg" width="75%">
-</p>
+#### Languages
 
-```latex
-\begin{framedquest*}
-    Based on the theorem \ref{thm:Triangle inequality}, what is the shortest path from a point $A$ to a point $B$ in Euclidean geometry ?
-\end{framedquest*}
-```
-<p align="center">
-    <img src="resources/theorems/features/jpg/framedquest_unnumbered.jpg" width="75%">
-</p>
+| Package | Purpose           |
+|:-------:|:----------------- |
+| `babel` | Languages support |
 
-## Packages
+#### Style
 
-#### Mathematics
-
-|      Package       | Description                                                                   |
-|:------------------:|:----------------------------------------------------------------------------- |
-|     `amsmath`      | Provides environments (`align`, `alignat`, ...) to display aligned equations. |
-|     `amssymb`      | Provides additional [symbols](symbols).                                       |
-|        `bm`        | Defines the com­mand `\bm` which makes its ar­gu­ment bold.                   |
-| [`cancel`](cancel) | Defines commands to cross out math formulas.                                  |
-|  [`esint`](esint)  | Provides al­ter­nate in­te­gral sym­bols.                                     |
-
-#### Units
-
-|       Package        | Description                                                              |
-|:--------------------:|:------------------------------------------------------------------------ |
-| [`SIunits`](siunits) | Provides tools to typeset phys­i­cal units fol­low­ing the S.I. rules.   |
-| [`SIstyle`](sistyle) | Provides tools to nicely display numerical values with or without units. |
-
-#### Theorems
-
-|  Package   | Description                                         |
-|:----------:|:--------------------------------------------------- |
-|  `amsthm`  | Provides tools to define theorem-like environments. |
-| `thmtools` | Provides the command `\listoftheorems`.             |
+|  Package   | Customize                           |
+|:----------:|:----------------------------------- |
+| `geometry` | Document size and margins           |
+| `fancyhdr` | Document headers and footers        |
+| `parskip`  | Text indentations                   |
+| `enumitem` | Lists (`enumerate`, `itemize`, ...) |
+| `csquotes` | Quotes                              |
+|  `color`   | Colors                              |
 
 #### Figures
 
-|                   Package                   | Description                                                     |
-|:-------------------------------------------:|:--------------------------------------------------------------- |
-|                   `float`                   | Provides the `h` positioning letter for floats.                 |
-|                  `caption`                  | Pro­vides ways to customize cap­tions in floating environments. |
-|                   `array`                   | Modifies some `array` and `tabular` settings.                   |
-| [`multicol`](multicol) | Defines commands to concatenate multiple columns.               |
-| [`multirow`](multirow) | Defines commands to concatenate multiple rows.                  |
+|        Package         | Purpose                                          |
+|:----------------------:|:------------------------------------------------ |
+|        `float`         | `h` positioning for floats                       |
+|       `caption`        | Cap­tions customization in floating environments |
+|        `array`         | Customization of `array` and `tabular`           |
+| [`multicol`](multicol) | Concatenating multiple columns                   |
+| [`multirow`](multirow) | Concatenating multiple rows                      |
+
+#### Mathematics
+
+|      Package       | Purpose                                                  |
+|:------------------:|:-------------------------------------------------------- |
+|     `amsmath`      | Aligned equations environments (`align`, `alignat`, ...) |
+|     `amssymb`      | Additional math symbols                                  |
+|        `bm`        | Bolding math symbols                                     |
+| [`cancel`](cancel) | Crossing out math formulas                               |
+|  [`esint`](esint)  | Al­ter­nate in­te­gral sym­bols                          |
+
+#### Theorems
+
+|  Package   | Purpose                            |
+|:----------:|:---------------------------------- |
+|  `amsthm`  | Defining theorem-like environments |
+| `thmtools` | Creating a `\listoftheorems`       |
+
+#### Units
+
+|       Package        | Purpose                                                 |
+|:--------------------:|:------------------------------------------------------- |
+| [`SIunits`](siunits) | Typesetting phys­i­cal units fol­low­ing the S.I. rules |
+| [`sistyle`](sistyle) | Displaying numerical values with or without units       |
 
 #### Others
 
-|                Package                | Description                                                               |
-|:-------------------------------------:|:------------------------------------------------------------------------- |
-| [`lipsum`](lipsum) | Gives access to the *Lorem Ip­sum* text.                                  |
-| [`mhchem`](mhchem) | Defines a chemical environment to typeset chemical formulas or equations. |
+|      Package       | Purpose                                    |
+|:------------------:|:------------------------------------------ |
+|     `hyperref`     | Clickable links and references             |
+|     `mdframed`     | Framed environments                        |
+| [`lipsum`](lipsum) | Access to the *Lorem Ip­sum* text          |
+| [`mhchem`](mhchem) | Typesetting chemical formulas or equations |

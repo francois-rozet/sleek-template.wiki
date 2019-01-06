@@ -1,4 +1,6 @@
-## [Lipsum](https://ctan.org/pkg/lipsum)
+## Lipsum
+
+Features of the [`lipsum`](https://ctan.org/pkg/lipsum) package.
 
 ### Commands
 
@@ -14,5 +16,5 @@ Where `a` and `b` are the respective numbers of the first and last paragraphs.
 \lipsum[1-2]
 ```
 <p align="center">
-    <img src="resources/others/lipsum/jpg/example.jpg" width="75%">
+    <img src="resources/packages/others/lipsum/jpg/example.jpg" width="75%">
 </p>

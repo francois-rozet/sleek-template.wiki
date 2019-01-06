@@ -1,0 +1,24 @@
+## [Home](Home)
+
+#### Libraries features
+
+* [Default](default)
+* [Figures](figures)
+* [Mathematics](mathematics)
+* [Theorems](theorems)
+* [Units](units)
+
+#### Basics reminder
+
+* [Symbols](symbols)
+
+#### Essential packages
+
+* [multicol](multicol)
+* [multirow](multirow)
+* [cancel](cancel)
+* [esint](esint)
+* [SIunits](siunits)
+* [sistyle](sistyle)
+* [lipsum](lipsum)
+* [mhchem](mhchem)
