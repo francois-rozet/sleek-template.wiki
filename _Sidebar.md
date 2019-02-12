@@ -4,6 +4,7 @@
 
 * [Default](default)
 * [Figures](figures)
+* [Informatics](informatics)
 * [Mathematics](mathematics)
 * [Theorems](theorems)
 * [Units](units)

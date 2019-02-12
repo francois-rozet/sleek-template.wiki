@@ -12,6 +12,7 @@ Sleek Template's libraries have some built-in features such as additional macros
 
 * [Default](default)
 * [Figures](figures)
+* [Informatics](informatics)
 * [Mathematics](mathematics)
 * [Theorems](theorems)
 * [Units](units)
@@ -72,6 +73,13 @@ It's sometimes hard to find the package you need. So here are the ones I find es
 |        `array`         | Customization of `array` and `tabular`           |
 | [`multicol`](multicol) | Concatenating multiple columns                   |
 | [`multirow`](multirow) | Concatenating multiple rows                      |
+
+#### Informatics
+
+|    Package    | Purpose                |
+|:-------------:|:---------------------- |
+|  `listings`   | Source code printing   |
+| `inconsolata` | Renew ttfamily's fonts |
 
 #### Mathematics
 
