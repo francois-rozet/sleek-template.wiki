@@ -11,9 +11,9 @@ Features of the [`mathematics`](https://github.com/Donshel/sleek-template/blob/m
         \rbk{\frac{\pi}{2}} \quad \sbk{\frac{\pi}{2}} \quad \cbk{\frac{\pi}{2}}
     $$
     ```
-    <p align="center">
+    <div align="center">
         <img src="resources/libraries/mathematics/jpg/bk.jpg" width="40%">
-    </p>
+    </div>
 
 * `\abs` and `\norm` are respectively the absolute value and the norm of their argument.
 
@@ -22,9 +22,9 @@ Features of the [`mathematics`](https://github.com/Donshel/sleek-template/blob/m
         \abs{\frac{\pi}{2}} \quad \norm{\frac{\pi}{2}}
     $$
     ```
-    <p align="center">
+    <div align="center">
         <img src="resources/libraries/mathematics/jpg/norm.jpg" width="40%">
-    </p>
+    </div>
 
 * `\fact` is meant to display the factorial of its argument which means it adds an exclamation mark to it.
 
@@ -33,9 +33,9 @@ Features of the [`mathematics`](https://github.com/Donshel/sleek-template/blob/m
         \fact{n} = \prod_{i = 1}^{n} i
     $$
     ```
-    <p align="center">
+    <div align="center">
         <img src="resources/libraries/mathematics/jpg/fact.jpg" width="40%">
-    </p>
+    </div>
 
 * `\deriv` draws a roman `d`, typical to derivatives and integrals.
 
@@ -44,6 +44,6 @@ Features of the [`mathematics`](https://github.com/Donshel/sleek-template/blob/m
         \frac{\deriv \bm{x}}{\deriv t} = \bm{v}
     $$
     ```
-    <p align="center">
+    <div align="center">
         <img src="resources/libraries/mathematics/jpg/deriv.jpg" width="40%">
-    </p>
+    </div>

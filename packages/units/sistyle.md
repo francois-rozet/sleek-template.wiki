@@ -14,7 +14,7 @@ Where
 * `value` follows the scientific formatting of numbers.
 * `units` should be typeset using the [SIunits](SIunits.md) formatting.
 
-#### Examples
+### Examples
 
 ```latex
 $$
@@ -30,6 +30,6 @@ $$
     \SI{9.81}{\meter\usk\second\rpsquared} \quad \SI{299.6e6}{\meter\per\second}
 $$
 ```
-<p align="center">
+<div align="center">
     <img src="resources/packages/units/sistyle/jpg/example_SI.jpg" width="50%">
-</p>
+</div>

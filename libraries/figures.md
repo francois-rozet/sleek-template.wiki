@@ -18,5 +18,5 @@ Features of the [`figures`](https://github.com/Donshel/sleek-template/blob/maste
     \begin{float}
         ...
         \noskipcaption{...}
-    \end{fload}
+    \end{float}
     ```

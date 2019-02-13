@@ -16,7 +16,7 @@ Where
 
 > The created box has no vertical borders unless it is specified in `pos` with `|`.
 
-#### Examples
+### Examples
 
 ```latex
 \begin{tabular}{|r|r|c|l|}
@@ -26,6 +26,6 @@ Where
     cd & ghi &     mnop     & wyz  \\ \hline
 \end{tabular}
 ```
-<p align="center">
+<div align="center">
     <img src="resources/packages/figures/multicol/jpg/example.jpg" width="40%">
-</p>
+</div>

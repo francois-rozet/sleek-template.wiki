@@ -14,7 +14,7 @@ Where
 * `width` is the width of the created box.
 * `content` is the content of the created box.
 
-#### Examples
+### Examples
 
 ```latex
 \begin{tabular}{|l|c|r|}

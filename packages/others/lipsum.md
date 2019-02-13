@@ -10,11 +10,11 @@ Features of the [`lipsum`](https://ctan.org/pkg/lipsum) package.
 
 Where `a` and `b` are the respective numbers of the first and last paragraphs.
 
-#### Examples
+### Examples
 
 ```latex
 \lipsum[1-2]
 ```
-<p align="center">
+<div align="center">
     <img src="resources/packages/others/lipsum/jpg/example.jpg" width="75%">
-</p>
+</div>

@@ -73,3 +73,27 @@ A few programming languages have their own style built-in.
 |   Java    |  `java`  |
 
 However, feel free to add further languages to the library.
+
+### Examples
+
+```latex
+\Nstyle{python}
+\begin{listing}[style=Npython]
+import numpy as np # Unnecessary import
+
+a, b = 1, 2
+
+if a < b:
+    print(str(a) + " is smaller than " + str(b))
+\end{listing}
+```
+<p align="center">
+    <img src="resources/libraries/informatics/jpg/example.jpg" width="50%">
+</p>
+
+Writing this code in a file `stupid-script.py` and using the command `\lstinputlisting` has the exact same output.
+
+```latex
+\Nstyle{python}
+\lstinputlisting[style=Npython]{stupid-script.py}
+```

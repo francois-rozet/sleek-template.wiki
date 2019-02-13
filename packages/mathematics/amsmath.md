@@ -18,7 +18,7 @@ Features of the [`amsmath`](https://ctan.org/pkg/amsmath) package.
 |:--------------:|:---------------------- |
 | `subequations` | Sub-labeling equations |
 
-#### Examples
+### Examples
 
 ```latex
 \begin{align}
@@ -66,6 +66,6 @@ Features of the [`amsmath`](https://ctan.org/pkg/amsmath) package.
     \end{align}
 \end{subequations}
 ```
-<p align="center">
+<div align="center">
     <img src="resources/packages/mathematics/amsmath/jpg/subequations.jpg" width="80%">
-</p>
+</div>

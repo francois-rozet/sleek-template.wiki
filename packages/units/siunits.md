@@ -8,9 +8,9 @@ Features of the [`SIunits`](https://ctan.org/pkg/siunits) package.
 
 #### Units
 
-<p align="center">
+<div align="center">
     <img src="resources/packages/units/siunits/jpg/commands.jpg" width="60%">
-</p>
+</div>
 
 #### Operators
 
@@ -24,13 +24,13 @@ Features of the [`SIunits`](https://ctan.org/pkg/siunits) package.
 | `\reciprocal` | Inverse         |    After    |
 | `\rpsquared`  | Inversed square |    After    |
 
-#### Examples
+### Examples
 
 ```latex
 $$
     \joule = \newton\usk\meter = \kilogram\usk\meter\usk\second\rpsquared\usk\meter = \kilogram\usk\square\meter\per\second\squared
 $$
 ```
-<p align="center">
+<div align="center">
     <img src="resources/packages/units/siunits/jpg/example.jpg" width="50%">
-</p>
+</div>

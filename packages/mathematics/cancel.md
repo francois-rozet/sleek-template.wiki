@@ -9,13 +9,13 @@ Features of the [`cancel`](https://ctan.org/pkg/cancel) package.
 | `\cancel`  | Crosses out its argument from bottom-left to top-right |  `{arg}`  |
 | `\bcancel` | Crosses out its argument from bottom-right to top-left |  `{arg}`  |
 
-#### Examples
+### Examples
 
 ```latex
 $$
     \cancel{\cos^2 \theta + \sin^2 \theta} + 2 \sin \theta \cos \theta - \cancel{1} = \sin 2\theta
 $$
 ```
-<p align="center">
+<div align="center">
     <img src="resources/packages/mathematics/cancel/jpg/example.jpg" width="40%">
-</p>
+</div>

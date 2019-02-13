@@ -6,21 +6,21 @@ This page lists some typographies provided by vanilla LaTeX and `AMSsymb` packag
 
 The following commands have to be used outside math environments.
 
-<p align="center">
+<div align="center">
     <img src="resources/basics/typographies/jpg/vanilla/text.jpg" width="75%">
-</p>
+</div>
 <p align="center"><i>LaTeX text typographies</i></p>
 
 ### Math
 
 The following commands have to be used inside math environments.
 
-<p align="center">
+<div align="center">
     <img src="resources/basics/typographies/jpg/vanilla/math.jpg" width="75%">
-</p>
+</div>
 <p align="center"><i>LaTeX math typographies</i></p>
 
-<p align="center">
+<div align="center">
     <img src="resources/basics/typographies/jpg/ams/math.jpg" width="75%">
-</p>
+</div>
 <p align="center"><i>AMS math typographies</i></p>

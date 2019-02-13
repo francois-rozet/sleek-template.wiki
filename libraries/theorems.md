@@ -38,7 +38,7 @@ Features of the [`theorems`](https://github.com/Donshel/sleek-template/blob/mast
 
 > `arg1*` is the optional given name.
 
-#### Examples
+### Examples
 
 ```latex
 \begin{thm}[Triangle inequality]
@@ -95,6 +95,6 @@ Features of the [`theorems`](https://github.com/Donshel/sleek-template/blob/mast
     Based on the theorem \ref{thm:Triangle inequality}, what is the shortest path from a point $A$ to a point $B$ in Euclidean geometry ?
 \end{framedquest*}
 ```
-<p align="center">
+<div align="center">
     <img src="resources/libraries/theorems/jpg/framedquest_unnumbered.jpg" width="75%">
-</p>
+</div>
