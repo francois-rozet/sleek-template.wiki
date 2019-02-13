@@ -21,6 +21,7 @@ Sleek Template's libraries have some built-in features such as additional macros
 
 Everyone forgets, that's why we need reminders :wink:
 
+* [Lists](lists)
 * [Symbols](symbols)
 * [Typographies](typographies)
 
@@ -55,14 +56,14 @@ It's sometimes hard to find the package you need. So here are the ones I find es
 
 #### Style
 
-|  Package   | Customize                           |
-|:----------:|:----------------------------------- |
-| `geometry` | Document size and margins           |
-| `fancyhdr` | Document headers and footers        |
-| `parskip`  | Text indentations                   |
-| `enumitem` | Lists (`enumerate`, `itemize`, ...) |
-| `csquotes` | Quotes                              |
-|  `color`   | Colors                              |
+|       Package       | Customize                           |
+|:-------------------:|:----------------------------------- |
+|     `geometry`      | Document size and margins           |
+|     `fancyhdr`      | Document headers and footers        |
+|      `parskip`      | Text indentations                   |
+| [`enumitem`](lists) | Lists (`enumerate`, `itemize`, ...) |
+|     `csquotes`      | Quotes                              |
+|       `color`       | Colors                              |
 
 #### Figures
 
@@ -86,7 +87,7 @@ It's sometimes hard to find the package you need. So here are the ones I find es
 |       Package        | Purpose                                                  |
 |:--------------------:|:-------------------------------------------------------- |
 | [`amsmath`](amsmath) | Aligned equations environments (`align`, `alignat`, ...) |
-|      `amssymb`       | Additional math symbols                                  |
+| [`amssymb`](symbols) | Additional math symbols                                  |
 |         `bm`         | Bolding math symbols                                     |
 |  [`cancel`](cancel)  | Crossing out math formulas                               |
 |   [`esint`](esint)   | Al­ter­nate in­te­gral sym­bols                          |
