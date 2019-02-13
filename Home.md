@@ -21,6 +21,7 @@ Sleek Template's libraries have some built-in features such as additional macros
 
 Everyone forgets, that's why we need reminders :wink:
 
+* [Graphics](graphics)
 * [Lists](lists)
 * [Symbols](symbols)
 * [Typographies](typographies)

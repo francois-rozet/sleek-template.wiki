@@ -11,6 +11,7 @@
 
 #### Basics reminder
 
+* [Graphics](graphics)
 * [Lists](lists)
 * [Symbols](symbols)
 * [Typographies](typographies)
