@@ -18,6 +18,7 @@
 
 * [multicol](multicol)
 * [multirow](multirow)
+* [amsmath](amsmath)
 * [cancel](cancel)
 * [esint](esint)
 * [SIunits](siunits)

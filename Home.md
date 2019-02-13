@@ -83,13 +83,13 @@ It's sometimes hard to find the package you need. So here are the ones I find es
 
 #### Mathematics
 
-|      Package       | Purpose                                                  |
-|:------------------:|:-------------------------------------------------------- |
-|     `amsmath`      | Aligned equations environments (`align`, `alignat`, ...) |
-|     `amssymb`      | Additional math symbols                                  |
-|        `bm`        | Bolding math symbols                                     |
-| [`cancel`](cancel) | Crossing out math formulas                               |
-|  [`esint`](esint)  | Al­ter­nate in­te­gral sym­bols                          |
+|       Package        | Purpose                                                  |
+|:--------------------:|:-------------------------------------------------------- |
+| [`amsmath`](amsmath) | Aligned equations environments (`align`, `alignat`, ...) |
+|      `amssymb`       | Additional math symbols                                  |
+|         `bm`         | Bolding math symbols                                     |
+|  [`cancel`](cancel)  | Crossing out math formulas                               |
+|   [`esint`](esint)   | Al­ter­nate in­te­gral sym­bols                          |
 
 #### Theorems
 
