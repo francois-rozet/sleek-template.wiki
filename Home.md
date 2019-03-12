@@ -104,8 +104,7 @@ It's sometimes hard to find the package you need. So here are the ones I find es
 
 |       Package        | Purpose                                                 |
 |:--------------------:|:------------------------------------------------------- |
-| [`SIunits`](siunits) | Typesetting phys­i­cal units fol­low­ing the S.I. rules |
-| [`sistyle`](sistyle) | Displaying numerical values with or without units       |
+| [`siunitx`](siunitx) | Typesetting phys­i­cal units fol­low­ing the S.I. rules |
 
 #### Others
 

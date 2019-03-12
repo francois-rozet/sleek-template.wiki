@@ -9,6 +9,6 @@ Features of the [`units`](https://github.com/Donshel/sleek-template/blob/master/
     ```latex
     \ifx\decimalsign\undefined
     \else
-        \SIdecimalsign{\decimalsign}
+        \sisetup{output-decimal-marker = \decimalsign}
     \fi
     ```

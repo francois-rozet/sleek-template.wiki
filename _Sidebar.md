@@ -23,7 +23,6 @@
 * [amsmath](amsmath)
 * [cancel](cancel)
 * [esint](esint)
-* [SIunits](siunits)
-* [sistyle](sistyle)
+* [siunitx](siunitx)
 * [lipsum](lipsum)
 * [mhchem](mhchem)
