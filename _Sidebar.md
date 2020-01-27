@@ -1,10 +1,10 @@
 ## [Home](Home)
 
-#### Libraries features
+#### Features
 
-* [Default](default)
+* [Style](style)
 * [Figures](figures)
-* [Informatics](informatics)
+* [Listings](listings)
 * [Mathematics](mathematics)
 * [Theorems](theorems)
 * [Units](units)

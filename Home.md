@@ -6,13 +6,13 @@ If you think something is missing or if you spot a mistake, let me know by submi
 
 Have a great visit :v:
 
-## Libraries features
+## Features
 
-Sleek Template's libraries have some built-in features such as additional macros, commands and environments. Have a look :grin:
+Sleek Template has some built-in features such as additional macros, commands and environments. Have a look :grin:
 
-* [Default](default)
+* [Style](style)
 * [Figures](figures)
-* [Informatics](informatics)
+* [Listings](listings)
 * [Mathematics](mathematics)
 * [Theorems](theorems)
 * [Units](units)

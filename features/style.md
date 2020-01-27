@@ -1,6 +1,6 @@
-## Default
+## Style
 
-Features of the [`default`](https://github.com/Donshel/sleek-template/blob/master/include/libraries/default.tex) library.
+Styling features of the `sleek` package.
 
 ### Settings
 
@@ -30,14 +30,6 @@ Features of the [`default`](https://github.com/Donshel/sleek-template/blob/maste
     ```latex
     \renewcommand{\headrulewidth}{0pt}
     ```
-
-* Restoring the text indentations to normal.
-
-    ```latex
-    \restoreparindent
-    ```
-
-    > This line is commented (`%`) by default.
 
 ### Commands
 

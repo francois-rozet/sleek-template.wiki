@@ -1,6 +1,6 @@
 ## Mathematics
 
-Features of the [`mathematics`](https://github.com/Donshel/sleek-template/blob/master/include/libraries/mathematics.tex) library.
+Mathematics features of the `sleek` package.
 
 ### Macros
 

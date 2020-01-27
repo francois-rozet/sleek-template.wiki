@@ -1,6 +1,6 @@
 ## Theorems
 
-Features of the [`theorems`](https://github.com/Donshel/sleek-template/blob/master/include/libraries/theorems.tex) library.
+Theorems features of the `sleek-theorems` package.
 
 ### Settings
 

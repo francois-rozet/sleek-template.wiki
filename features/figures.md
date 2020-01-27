@@ -1,6 +1,6 @@
 ## Figures
 
-Features of the [`figures`](https://github.com/Donshel/sleek-template/blob/master/include/libraries/figures.tex) library.
+Figures features of the `sleek` package.
 
 ### Settings
 
