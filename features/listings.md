@@ -28,19 +28,19 @@ Listings features of the `sleek-listings` package.
     \begin{lstlisting}[style=matlabFrameTB]
     ```
 
-* `\NumberFrameStyle` creates a version of an existing listing style with line numbering and an all around frame.
+* `\FrameNumberStyle` creates a version of an existing listing style with line numbering and an all around frame.
 
     ```latex
-    \NumberFrameStyle{c}
+    \FrameNumberStyle{c}
     ...
     \begin{lstlisting}[style=cFrameNumber]
     ```
     > In the process of generating `xxxFrameNumber`, `xxxFrame` is also generated.
 
-* `\NumberFrameTBStyle` creates a version of an existing listing style with line numbering and a top and bottom frame.
+* `\FrameTBNumberStyle` creates a version of an existing listing style with line numbering and a top and bottom frame.
 
     ```latex
-    \NumberFrameTBStyle{cpp}
+    \FrameTBNumberStyle{cpp}
     ...
     \begin{lstlisting}[style=cppFrameTBNumber]
     ```
