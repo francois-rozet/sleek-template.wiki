@@ -4,10 +4,10 @@ Styling features of the `sleek` package.
 
 ### Settings
 
-* Setting paper type to A4 (`a4paper`) and margins to `2.5cm`.
+* Setting margins to `2.5cm`.
 
     ```latex
-    \geometry{paper=a4paper,top=3.5cm,bottom=2.5cm,right=2.5cm,left=2.5cm}
+    \geometry{top=3.5cm,bottom=2.5cm,right=2.5cm,left=2.5cm}
     ```
 
     > `top` is set to `3.5cm` in order to let space for the header.
