@@ -1,3 +1,7 @@
+# Warning
+
+This wiki is deprecated, please refer to the documentation file [`main.pdf`](https://github.com/francois-rozet/sleek-template/blob/master/main.pdf) for more information about Sleek Template.
+
 # Welcome
 
 Welcome, visitor. You find yourself on the Sleek Template's wiki. This wiki is meant to help you in your futures LaTeX adventures.
